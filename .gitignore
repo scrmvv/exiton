@@ -1,0 +1,39 @@
+# Local IDE/editor state
+.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+
+# Codex/local agent workspace
+.agents/
+.codex/
+
+# Environment and local config
+.env
+.env.*
+!.env.example
+config/database.local.php
+
+# Logs and runtime files
+*.log
+.php-server.*.log
+logs/
+tmp/
+temp/
+cache/
+
+# Dependencies/build output
+vendor/
+node_modules/
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Backups
+*.bak
+*.tmp
+*~
