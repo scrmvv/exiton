@@ -46,7 +46,7 @@ require __DIR__ . '/includes/header.php';
 <section class="category-grid">
     <?php $categoryIndex = 1; ?>
     <?php foreach ($categoryCounts as $category => $count): ?>
-        <?php $iconPath = 'assets/img/categories/category-' . $categoryIndex . '.png'; ?>
+        <?php $iconPath = 'assets/img/categories/category-' . $categoryIndex . '.svg'; ?>
         <a class="category-card" href="catalog.php?category=<?= urlencode($category) ?>">
             <span class="category-icon">
                 <?php if (is_file(__DIR__ . '/' . $iconPath)): ?>
@@ -60,7 +60,7 @@ require __DIR__ . '/includes/header.php';
         </a>
         <?php $categoryIndex++; ?>
     <?php endforeach; ?>
-    <?php $allIconPath = 'assets/img/categories/category-all.png'; ?>
+    <?php $allIconPath = 'assets/img/categories/category-all.svg'; ?>
     <a class="category-card" href="catalog.php">
         <span class="category-icon">
             <?php if (is_file(__DIR__ . '/' . $allIconPath)): ?>

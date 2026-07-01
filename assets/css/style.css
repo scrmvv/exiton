@@ -308,9 +308,9 @@ button { cursor: pointer; }
     height: 36px;
     margin-bottom: 12px;
     border-radius: 11px;
-    background: #eef6ff;
+    /* background: #eef6ff;
     color: var(--blue);
-    font-size: 20px;
+    font-size: 20px; */
 }
 .category-icon img {
     width: 100%;
@@ -867,6 +867,12 @@ button { cursor: pointer; }
     background: #eef6ff;
     font-weight: 900;
 }
+.contact-line span img {
+    width: 26px;
+    height: 26px;
+    display: block;
+    object-fit: contain;
+}
 .contact-line strong { display: block; margin-bottom: 3px; }
 .contact-line p { margin: 0; color: #5c6c81; }
 .contact-card .full-btn { margin-top: 18px; }
@@ -1116,6 +1122,10 @@ button { cursor: pointer; }
     height: 52px;
     border-radius: 14px;
 }
+.contact-line span img {
+    width: 30px;
+    height: 30px;
+}
 .contact-line strong {
     font-size: 17px;
     color: #172033;
@@ -1212,7 +1222,7 @@ button { cursor: pointer; }
     display: grid;
     place-items: center;
     border-radius: 14px;
-    background: #eef6ff;
+    /* background: #eef6ff; */
     color: var(--blue);
     font-size: 24px;
     font-weight: 900;

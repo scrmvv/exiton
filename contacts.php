@@ -14,28 +14,28 @@ require __DIR__ . '/includes/header.php';
 <section class="contacts-layout">
     <div class="contact-card">
         <div class="contact-line">
-            <span>⌖</span>
+            <span><img src="assets/img/contacts/geo-location.svg" alt="" width="28" height="28"></span>
             <div>
                 <strong>Адрес</strong>
                 <p>450037, Республика Башкортостан, г. Уфа, ул. Комсомольская, д. 98</p>
             </div>
         </div>
         <div class="contact-line">
-            <span>☎</span>
+            <span><img src="assets/img/contacts/phone.svg" alt="" width="28" height="28"></span>
             <div>
                 <strong>Телефон</strong>
                 <p>+7 (347) 226-96-36</p>
             </div>
         </div>
         <div class="contact-line">
-            <span>✉</span>
+            <span><img src="assets/img/contacts/email.svg" alt="" width="28" height="28"></span>
             <div>
                 <strong>Email</strong>
                 <p>ea@eksiton.ru</p>
             </div>
         </div>
         <div class="contact-line">
-            <span>◷</span>
+            <span><img src="assets/img/contacts/time-fill.svg" alt="" width="28" height="28"></span>
             <div>
                 <strong>Режим работы</strong>
                 <p>Пн–Пт: 9:00 — 18:00</p>
@@ -51,7 +51,6 @@ require __DIR__ . '/includes/header.php';
             height="100%"
             frameborder="0"
             allowfullscreen="true"></iframe>
-        <a class="map-open-link" href="https://yandex.ru/maps/-/CTQKMQpy" target="_blank" rel="noopener">Открыть в Яндекс Картах</a>
     </div>
 </section>
 <?php require __DIR__ . '/includes/footer.php'; ?>
